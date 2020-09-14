@@ -47,3 +47,33 @@ You're good to go
 * Set  the respective IP for both end devices
 * Make sure things are on
 Have fun
+
+
+# VLAN setup in Packet Tracer
+
+For this example we are going to assume that there are 3 different lans that need to be connected. 
+
+**Set up environment**
+
+
+* On a switch go to config/VLAN database and create your VLAN with its corresponding number
+* Configure which ports are associate with which VLAN
+* Assign ips to each of the LANs where the x value is the VLANs corresponding number in 192.168.x.1
+* Connect the PCs with their respective switches using copper straight through
+* Connect the switches with crossover cables
+* PCs in VLAN should be able to communicate with each other
+
+**Connect environment so computers can ping each other**
+
+
+* Select a switch 
+* Open the CLI tab
+* Enter the config interface
+* Config terminal
+* Interface FastEthernet0/4
+* Type the following
+* Switchport trunk native vlan 10
+* switchport nonegotiate
+* exit 
+* Connect that to a router
+
