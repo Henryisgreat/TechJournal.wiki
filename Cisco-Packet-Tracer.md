@@ -4,16 +4,26 @@ Viewing the information of a computer is the most infuriating thing ever, to get
 In drop down menu at the bottom of the packet open the ethernet drop down to view mac address source and destination much more easily
 
 **USAGE**
+
+
 * Control will allow you to place more than one of an item at a time
 * The routers will take time to connect so be patient
 * Always make sure to ping each computer from each computer to fill up the CAM table of the router. This is best done early into the process of setting up a network. 
+
+
 **Subnetting**
+
+
 * Set up router with correct subnet address
 * Make sure router is on lol
 * Assign first useable host address to the switch
 * Make sure each computer has the switch’s ip as their default gateway
 * You should be good to go
+
+
 **Rip Routing**
+
+
 Step 1, turn the damn router on
 In the CLI, use commands 
 Enable
@@ -22,11 +32,15 @@ Rip routing
 Version 2
 Network [target ip]
 You're good to go 
+
+
 **Setting up a basic network with two subnets**
+
+
 * Requirements
-**  Switch x2
-**  End device x2
-** Router x1
+*  Switch x2
+*  End device x2
+* Router x1
 * Connect the switches to the router using a straight-through cable. 
 * Set the switch ip in the router to any x.x.x.1 address
 * Set the default gateway for both end devices to their respective x.x.x.1 address
