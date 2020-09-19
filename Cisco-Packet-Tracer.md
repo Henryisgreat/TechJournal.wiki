@@ -83,3 +83,5 @@ For this example we are going to assume that there are 3 different lans that nee
 
 * go to cli on switch
 * [int vlan 1] (to select the switches vlan) 
+* when in (config-if) use [ip address 10.0.0.2 255.255.255.0] to assign ip and subnet.
+* send [no shutdown] command immediately after or it will not work
