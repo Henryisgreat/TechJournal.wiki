@@ -77,3 +77,9 @@ For this example we are going to assume that there are 3 different lans that nee
 * exit 
 * Connect that to a router
 
+
+# Configure an IP address on a switch
+
+
+* go to cli on switch
+* [int vlan 1] (to select the switches vlan) 
