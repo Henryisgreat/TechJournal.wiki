@@ -85,3 +85,11 @@ For this example we are going to assume that there are 3 different lans that nee
 * [int vlan 1] (to select the switches vlan) 
 * when in (config-if) use [ip address 10.0.0.2 255.255.255.0] to assign ip and subnet.
 * send [no shutdown] command immediately after or it will not work
+
+
+**Setting up a basic network with two subnets**
+
+# Routing Know How
+* use [ip routing] to enable routing on multilayer switches
+
+
