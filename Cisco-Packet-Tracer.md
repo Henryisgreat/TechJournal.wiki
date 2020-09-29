@@ -93,3 +93,6 @@ For this example we are going to assume that there are 3 different lans that nee
 * use [ip routing] to enable routing on multilayer switches
 
 
+# NAT and PAT
+
+* configuration of router connected with the dhcp server
