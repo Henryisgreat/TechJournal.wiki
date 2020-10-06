@@ -90,9 +90,25 @@ For this example we are going to assume that there are 3 different lans that nee
 **Setting up a basic network with two subnets**
 
 # Routing Know How
-* use [ip routing] to enable routing on multilayer switches
+
+
+* give routers IP
+
+
+* `R1>enable `
+
+`R1#configure terminal`
+
+`R1(config)#interface g0/0`
+
+`R1(config-if)#ip address IPADDRESS SUBNETMASK8`
+
+`R1(config-if)#no shutdown`
+
 
 
 # NAT and PAT
+
+**Configure NAT interfaces**
 
 * configuration of router connected with the dhcp server
