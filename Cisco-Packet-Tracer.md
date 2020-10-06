@@ -111,4 +111,8 @@ For this example we are going to assume that there are 3 different lans that nee
 
 **Configure NAT interfaces**
 
+*Firstly, You must set up the inside and outside facing interfaces
+
+* use `ip nat inside` and `ip nat outside`
+
 * configuration of router connected with the dhcp server
