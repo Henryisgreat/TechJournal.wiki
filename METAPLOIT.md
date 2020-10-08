@@ -1,4 +1,5 @@
 Metasploit
+sudo service postgresql start
 Henryisgreat edited this page now · 3 revisions
 What command do you type to access the msf console? msfconsole
 
