@@ -110,6 +110,8 @@ For this example we are going to assume that there are 3 different lans that nee
 # NAT and PAT
 
 **Configure NAT interfaces on external facing router**
+    
+**(NAT ASSUMES THAT YOU ALREADY HAVE SOME FORM OF ROUTING IN PLACE, DO NOT SET UP NAT?PAT WITHOUT SETTING UP ROUTING FIRST, YOU WILL BE SAD AND CONFUSED)**
 
 * Firstly, You must set up the inside and outside facing interfaces:
 
@@ -117,7 +119,7 @@ For this example we are going to assume that there are 3 different lans that nee
 
 * use `ip nat inside` and `ip nat outside` to deliniate which will be the inside/outside facing interface. 
 
-* configuration of router connected with the dhcp server
+* Throw down static rule for nat: `ip nat inside source static INSIDE_ADDRESS OUTSIDE_ADDRESS`
 
 
 **Configure PAT interfaces on external facing router**
@@ -129,4 +131,8 @@ For this example we are going to assume that there are 3 different lans that nee
 * Create an access-list that defines which IP's can use the puvlic IP pool: `access-list 1 permit INTERNAL_RANGE INTERNAL_MASK` (this is a little confusing, notify the final octet in the netmask, so if the range is 192.168.1.0 write the mask as 0.0.0.255
 
 * Assign pool and access rule to interface with nat statement: `ip nat inside source list 1 pool test overload`
+
+
+
+
 
