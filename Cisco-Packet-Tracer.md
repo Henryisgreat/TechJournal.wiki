@@ -134,5 +134,13 @@ For this example we are going to assume that there are 3 different lans that nee
 
 
 
+# IPv6 Routing
+
+* to give a router an ipv6 address, use the command in config mode: `ipv6 general-prefix NAME IPV6_PREFIX_FOR_NETWORK/64`
+
+* * The prefix should be whatever is assigned to that network, for instance: 2620:E4:C000::/64
+
+* Assign an ip address to an interface with `interface NAME` and `IPv6 address NAME ::0:0:0:1`
+
 
 
