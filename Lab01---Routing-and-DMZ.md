@@ -3,7 +3,7 @@
 
 
 * User: Champuser
-* Pass: Ch@mpl@1n!21
+* Pass: ********
 * Create user
   * `Adduser henry`
   * `Usermod -aG sudo henry`
@@ -19,7 +19,7 @@
 # FW01 setup
 
 * User: Vyos
-* Pass: Ch@mpl@1n!21
+* Pass: ********
 * Configure hostname
   * `Configure `
   * `Set system host-name fw1-henry`
