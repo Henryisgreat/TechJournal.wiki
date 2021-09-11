@@ -2,7 +2,7 @@
 
 * [Packet Tracer/Cisco](https://github.com/Henryisgreat/TechJournal/wiki/Cisco-Packet-Tracer)
 
-* [Network Security and Controls lab01](https://github.com/Henryisgreat/TechJournal/wiki/Lab01---Routing-and-DMZ)
+
 
 * [Exploitation](https://github.com/Henryisgreat/TechJournal/wiki/Exploits)
 
@@ -11,3 +11,6 @@
 
 # SCRIPTING
 
+# Network Security and Controls
+
+* [Routing and DMZ lab01](https://github.com/Henryisgreat/TechJournal/wiki/Lab01---Routing-and-DMZ)
