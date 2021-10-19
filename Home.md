@@ -17,5 +17,5 @@
 * [Logging lab02](https://github.com/Henryisgreat/TechJournal/wiki/Lab02---Logging)
 * [MGMT Network lab03](https://github.com/Henryisgreat/TechJournal/wiki/Lab03---MGMT-Network)
 * [Network Firewall lab04](https://github.com/Henryisgreat/TechJournal/wiki/Lab04---Network-Firewall)
-* [Firewall and Web Proxies lab05]
+* [Firewall and Web Proxies lab05](https://github.com/Henryisgreat/TechJournal/wiki/Lab05---Web-Proxy)
 * [DNS lab06]
