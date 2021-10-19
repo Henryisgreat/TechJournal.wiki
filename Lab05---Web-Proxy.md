@@ -1,16 +1,16 @@
 ## FW1-henry
 
 * Configure firewall to deny traffic using the kern facility at debug level. 
-*   `Configure `
-*   `Set system syslog host 172.16.200.10 facility kern level debug`
-*   `Commit`
-*   `Save`
+  * `Configure `
+  * `Set system syslog host 172.16.200.10 facility kern level debug`
+  * `Commit`
+  * `Save`
 * Create a rule to allow web01 to update network time (udp/123) via the WAN (DMZ-to-WAN)
-*   `Set firewall name DMZ-to-WAN rule 10 action accept`
-*   `Set firewall name DMZ-to-WAN rule 10 protocol udp`
-*   `Set firewall name DMZ-to-WAN rule 10 destination port 123`
-*   `Commit `
-*   `Save`
+  * `Set firewall name DMZ-to-WAN rule 10 action accept`
+  * `Set firewall name DMZ-to-WAN rule 10 protocol udp`
+  * `Set firewall name DMZ-to-WAN rule 10 destination port 123`
+  * `Commit `
+  * `Save`
 
 
 ## PROXY-henry
