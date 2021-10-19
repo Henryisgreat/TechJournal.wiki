@@ -12,9 +12,6 @@
     * Ip address 172.16.150.50
 
 
-## FW01
-DO NAT 
-DO DNS
 
 
 ## FW-MGMT
