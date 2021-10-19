@@ -14,3 +14,8 @@
 # Network Security and Controls
 
 * [Routing and DMZ lab01](https://github.com/Henryisgreat/TechJournal/wiki/Lab01---Routing-and-DMZ)
+* [Logging lab02]
+* [MGMT Network lab03]
+* [Network Firewall lab04]
+* [Firewall and Web Proxies lab05]
+* [DNS lab06]
