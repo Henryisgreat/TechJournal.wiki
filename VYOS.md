@@ -1,20 +1,16 @@
+**# = configure || $ = console**
+# Misc Important Configurations
 
-# FW01 setup
+* Change a password
+  * `set system login user <name> authentication plaintext-password <password> `
+* Enable RSA key only ssh
+  * '#set service ssh disable-password-authentication'
+  * '$ restart ssh'
+  * '$ generate ssh server-key'
+  * '$ generate ssh client-key /path/to/private_key'
+  * '$ generate public-key-commands name <username> path <location>'
+    * '#set system login user <user> authentication public-keys <user>@<example.domain> type ssh-rsa' 
+# Servicces
+* SSH 
+  * `# set service ssh port <port[leave blank if port 22]>` 
 
-* User: Vyos
-* Pass: ********
-* Configure hostname
-  * `Configure `
-  * `Set system host-name fw1-henry`
-  * `Commit`
-  * `Save `
-  * `Exit`
-  * `Restart until you get the good hostname`
-* Configure network interfaces (eth0 (WAN) eth1 (DMZ) and eth2 (LAN))
-  * `Configure`
-  * `Delete interfaces ethernet eth0 address dhcp`
-  * `Set interfaces ethernet eth0 address 10.0.17.117/24`
-  * `Set interface ethernet eth0 description SEC350-WAN`
-  * `Commit `
-  * `Save`
-* Configure NAT and DNS forwarding on FW01
