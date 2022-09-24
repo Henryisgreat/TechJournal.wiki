@@ -5,4 +5,4 @@
 
 1: Opening a web server on port 8666 using python 3. (This can be done as any user on the target machine)
 2: Initiate an SSH session where port 8666 is bound to the localhost on port 9666 
-3: connect to the target machine n just shit on it
+3: connect to the target machine
